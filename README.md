@@ -52,6 +52,8 @@ Every update is run through [Markup Link Checker](https://github.com/becheran/ml
 
 - [Paletro](https://appmakes.io/paletro) - command palette to access any functionality of a currently opened application.
 
+- [Papack](https://github.com/SSStingg/Papack) - free, open-source macOS app to migrate apps plus their data to an external drive, with one-click cleanup and WeChat/QQ cache cleaning. Localized in 14 languages.
+
 - [Pearcleaner](https://itsalin.com/appInfo/?id=pearcleaner) - apps uninstaller tool with leftover files search.
 
 - [Rapidmg](https://rapidmg.branchseer.com/) - fast app extraction from a `.dmg` file with optional cleanup.
